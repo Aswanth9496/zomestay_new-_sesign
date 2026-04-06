@@ -1,0 +1,215 @@
+/* Booking Modal Background Overlay */
+.booking-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(42, 54, 47, 0.4);
+  backdrop-filter: blur(12px);
+  z-index: 1200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+/* Modal Content Container */
+.booking-modal-content {
+  background: var(--white);
+  width: 100%;
+  max-width: 500px;
+  border-radius: 28px;
+  box-shadow: 0 40px 120px rgba(0, 0, 0, 0.2);
+  position: relative;
+  overflow: hidden;
+  padding: 40px;
+}
+
+/* Close Button */
+.modal-close-btn {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  background: none;
+  border: none;
+  color: var(--ash-green-light);
+  cursor: pointer;
+  transition: color 0.2s;
+  padding: 8px;
+  z-index: 10;
+}
+
+.modal-close-btn:hover {
+  color: var(--gold);
+}
+
+/* Modal Header & Success State */
+.modal-header, .booking-success-state {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.modal-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2.2rem;
+  font-weight: 600;
+  color: var(--charcoal);
+  margin-bottom: 8px;
+}
+
+.modal-subtitle {
+  font-size: 0.95rem;
+  color: var(--ash-green-light);
+  line-height: 1.5;
+}
+
+/* Read-Only Data Section */
+.modal-data-section {
+  background: var(--off-white);
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.data-item {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.data-icon {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--white);
+  border-radius: 8px;
+  color: var(--gold);
+}
+
+.data-info label {
+  display: block;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ash-green-light);
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.data-info p {
+  font-family: 'Jost', sans-serif;
+  font-size: 0.95rem;
+  color: var(--charcoal);
+  font-weight: 500;
+}
+
+/* Form Styling */
+.booking-modal-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-family: 'Jost', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 500;
+  margin-bottom: 8px;
+  color: var(--charcoal);
+}
+
+.input-wrapper {
+  display: flex;
+  align-items: center;
+  background: var(--off-white);
+  border: 1.5px solid transparent;
+  border-radius: 12px;
+  padding: 0 16px;
+  height: 52px;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.input-wrapper:focus-within {
+  background: var(--white);
+  border-color: var(--gold-pale);
+  box-shadow: 0 0 0 4px rgba(183, 151, 98, 0.05);
+}
+
+.input-wrapper.has-error {
+  border-color: #e74c3c;
+  background: rgba(231, 76, 60, 0.02);
+}
+
+.input-wrapper svg {
+  color: var(--ash-green-light);
+  margin-right: 12px;
+}
+
+.input-wrapper input {
+  flex: 1;
+  background: none;
+  border: none;
+  height: 100%;
+  padding: 0;
+  font-family: 'Jost', sans-serif;
+  font-size: 0.95rem;
+  color: var(--charcoal);
+}
+
+.input-wrapper input:focus {
+  outline: none;
+}
+
+.error-text {
+  font-size: 0.75rem;
+  color: #e74c3c;
+  margin-top: 6px;
+  display: block;
+}
+
+/* Final Confirmation Button */
+.confirm-booking-btn {
+  margin-top: 12px;
+  padding: 18px;
+  font-size: 1rem;
+  width: 100%;
+  justify-content: center;
+}
+
+.modal-footer-note {
+  font-size: 0.75rem;
+  color: var(--ash-green-light);
+  text-align: center;
+  line-height: 1.5;
+  margin-top: 16px;
+}
+
+/* Success State Specifics */
+.booking-success-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.success-icon-wrap {
+  margin-bottom: 24px;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 600px) {
+  .booking-modal-content {
+    padding: 32px 24px;
+    border-radius: 24px 24px 0 0;
+    position: fixed;
+    bottom: 0;
+    max-width: 100%;
+    margin-top: auto;
+  }
+}

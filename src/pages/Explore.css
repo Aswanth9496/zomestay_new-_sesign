@@ -1,0 +1,115 @@
+.explore-page {
+  padding-top: 100px;
+  background: var(--off-white);
+  min-height: 100vh;
+}
+
+.explore-header {
+  padding: 60px 52px 40px;
+  text-align: center;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.explore-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(2.5rem, 5vw, 3.8rem);
+  font-weight: 300;
+  color: var(--charcoal);
+  margin-bottom: 32px;
+}
+
+.explore-title em {
+  font-style: italic;
+  color: var(--ash-green);
+}
+
+/* Search Bar - Premium Glassmorphism */
+.explore-search-container {
+  max-width: 720px;
+  margin: 0 auto 48px;
+  position: relative;
+}
+
+.explore-search-bar {
+  display: flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(74, 94, 82, 0.1);
+  border-radius: 60px;
+  padding: 8px 8px 8px 28px;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 10px 30px rgba(74, 94, 82, 0.05);
+}
+
+.explore-search-bar:focus-within {
+  background: var(--white);
+  box-shadow: 0 20px 40px rgba(74, 94, 82, 0.1);
+  border-color: var(--ash-green-pale);
+  transform: translateY(-2px);
+}
+
+.explore-search-input {
+  flex: 1;
+  background: none;
+  border: none;
+  outline: none;
+  font-family: 'Jost', sans-serif;
+  font-size: 1rem;
+  color: var(--charcoal);
+  padding: 12px 0;
+}
+
+.explore-search-input::placeholder {
+  color: var(--ash-green-light);
+  opacity: 0.6;
+}
+
+.explore-search-btn {
+  background: var(--ash-green);
+  color: var(--white);
+  border: none;
+  border-radius: 50%;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.3s, background 0.3s;
+}
+
+.explore-search-btn:hover {
+  background: var(--ash-green-dark);
+  transform: scale(1.05);
+}
+
+.explore-stats {
+  font-family: 'Jost', sans-serif;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--ash-green-light);
+  margin-top: 24px;
+}
+
+/* Transitions */
+.fade-in {
+  animation: fadeIn 0.8s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .explore-header {
+    padding: 40px 20px 24px;
+  }
+  .explore-search-bar {
+    padding-left: 20px;
+  }
+}
